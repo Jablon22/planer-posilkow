@@ -289,20 +289,30 @@ function otworzDialog({ tytul, tresc, klasa = '', poOtwarciu, przyZamknieciu }) 
   if (pierwszy) pierwszy.focus();
 }
 
+// Sprzątanie po zamknięciu wykonujemy synchronicznie. Zdarzenie „close” przychodzi asynchronicznie
+// i mogłoby wyczyścić okno otwarte tuż po zamknięciu poprzedniego.
+function sprzatnijDialog() {
+  const fn = dialogPrzyZamknieciu;
+  dialogPrzyZamknieciu = null;
+  dialog.innerHTML = '';
+  const otwieracz = dialogOtwieracz;
+  dialogOtwieracz = null;
+  if (fn) fn();
+  if (dialog.open) return; // przyZamknieciu mogło otworzyć kolejne okno
+  if (otwieracz && document.contains(otwieracz)) otwieracz.focus();
+  else $('#glowna')?.focus();
+}
+
 function zamknijDialog() {
   if (!dialog.open) return;
   if (typeof dialog.close === 'function') dialog.close();
   else dialog.removeAttribute('open');
+  sprzatnijDialog();
 }
 
+// zamknięcie klawiszem Esc (przeglądarka zamyka okno sama)
 dialog.addEventListener('close', () => {
-  const fn = dialogPrzyZamknieciu;
-  dialogPrzyZamknieciu = null;
-  dialog.innerHTML = '';
-  if (fn) fn();
-  if (dialogOtwieracz && document.contains(dialogOtwieracz)) dialogOtwieracz.focus();
-  else $('#glowna')?.focus();
-  dialogOtwieracz = null;
+  if (!dialog.open && dialog.innerHTML) sprzatnijDialog();
 });
 
 dialog.addEventListener('click', (e) => {
@@ -572,7 +582,11 @@ function htmlWynikow(f, tryb) {
       : f.zakladka === 'moje' && !stan.wlasne.length
         ? 'Nie masz jeszcze własnych przepisów.'
         : 'Brak przepisów pasujących do filtrów.';
-    return `<p class="pusto">${tekst}</p>`;
+    const bezPosilku = f.posilek ? filtruj(przepisy, { ...doFiltra(f), posilek: undefined }).length : 0;
+    const wskazowka = bezPosilku
+      ? `<br>Bez filtra „${esc(f.posilek)}” pasuje ${ileSlownie(bezPosilku, 'przepis')} – zmień „Posiłek” w filtrach na „dowolny”.`
+      : '';
+    return `<p class="pusto">${tekst}${wskazowka}</p>`;
   }
   return `<p class="liczba-wynikow" role="status">${ileSlownie(wyniki.length, 'przepis')}</p>
     <div class="karty">${wyniki.map((p) => htmlKarty(p, tryb)).join('')}</div>`;

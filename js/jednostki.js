@@ -64,10 +64,10 @@ export function zaokraglijBaze(x) {
   return zaokraglij(x, 50);
 }
 
-/** Zaokrąglenie sztuk: w górę do połówek (żeby nie zabrakło). */
+/** Zaokrąglenie sztuk w górę (żeby nie zabrakło): poniżej 2 do połówek, wyżej do pełnych. */
 export function zaokraglijSztuki(x) {
   if (x <= 0) return 0;
-  return wGore(x, 0.5);
+  return x < 2 ? wGore(x, 0.5) : wGore(x, 1);
 }
 
 /**

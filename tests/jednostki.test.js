@@ -53,7 +53,9 @@ test('formatowanie sztuk i łyżek z odmianą', () => {
   assert.equal(formatujIlosc(1, 'szt.'), '1 sztuka');
   assert.equal(formatujIlosc(2, 'szt.'), '2 sztuki');
   assert.equal(formatujIlosc(5, 'szt.'), '5 sztuk');
-  assert.equal(formatujIlosc(1.2, 'szt.'), '1,5 sztuki', 'sztuki zaokrąglane w górę do połówek');
+  assert.equal(formatujIlosc(1.2, 'szt.'), '1,5 sztuki', 'poniżej 2 sztuk zaokrąglenie w górę do połówek');
+  assert.equal(formatujIlosc(12.33, 'ząbek'), '13 ząbków', 'od 2 sztuk zaokrąglenie w górę do pełnych');
+  assert.equal(formatujIlosc(2, 'szt.'), '2 sztuki');
   assert.equal(formatujIlosc(3, 'ząbek'), '3 ząbki');
   assert.equal(formatujIlosc(6, 'ząbek'), '6 ząbków');
   assert.equal(formatujIlosc(1, 'puszka'), '1 puszka');
