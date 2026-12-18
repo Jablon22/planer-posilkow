@@ -1,0 +1,7090 @@
+[
+  {
+    "id": "jajecznica-ze-szczypiorkiem",
+    "nazwa": "Jajecznica ze szczypiorkiem",
+    "kuchnia": "polska",
+    "posilek": [
+      "śniadanie"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 10,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "jajka",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "jajka",
+        "ilosc": 6,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "szczypiorek",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "chleb żytni",
+        "ilosc": 4,
+        "jednostka": "kromka",
+        "dzial": "pieczywo"
+      }
+    ],
+    "kroki": [
+      "Roztrzep jajka z solą i pieprzem.",
+      "Rozgrzej masło na patelni na małym ogniu.",
+      "Wlej jajka i mieszaj powoli szpatułką, aż się zetną, ale pozostaną wilgotne.",
+      "Posyp posiekanym szczypiorkiem i podawaj z chlebem."
+    ]
+  },
+  {
+    "id": "owsianka-z-jablkiem",
+    "nazwa": "Owsianka z jabłkiem i cynamonem",
+    "kuchnia": "polska",
+    "posilek": [
+      "śniadanie"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 10,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "słodkie",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "płatki owsiane",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "napój owsiany",
+        "ilosc": 400,
+        "jednostka": "ml",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "jabłka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cynamon",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "orzechy włoskie",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "syrop klonowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "inne"
+      }
+    ],
+    "kroki": [
+      "Zagotuj napój owsiany z płatkami i gotuj 4–5 minut, mieszając.",
+      "Jabłko zetrzyj na tarce lub pokrój w kostkę i dodaj razem z cynamonem.",
+      "Przełóż do misek, posyp posiekanymi orzechami i polej syropem klonowym."
+    ]
+  },
+  {
+    "id": "rosol-z-kurczaka",
+    "nazwa": "Rosół z kurczaka",
+    "kuchnia": "polska",
+    "posilek": [
+      "obiad"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 150,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "zupa",
+      "klasyk"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "udka z kurczaka",
+        "ilosc": 800,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pietruszka korzeń",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "seler korzeń",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "por",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ziele angielskie",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "liść laurowy",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "makaron nitki",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Udka opłucz, zalej 3 l zimnej wody i powoli zagotuj, zbierając szumowiny.",
+      "Cebulę opal nad palnikiem, warzywa obierz i dodaj do garnka razem z zielem, liśćmi laurowymi i pieprzem.",
+      "Gotuj na bardzo małym ogniu około 2 godzin, pod koniec posól.",
+      "Makaron ugotuj osobno według opakowania.",
+      "Podawaj rosół z makaronem, marchewką i natką."
+    ]
+  },
+  {
+    "id": "kotlet-schabowy",
+    "nazwa": "Kotlet schabowy z ziemniakami i mizerią",
+    "kuchnia": "polska",
+    "posilek": [
+      "obiad"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 50,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "klasyk"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "schab",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "bułka tarta",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 100,
+        "jednostka": "ml",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ziemniaki",
+        "ilosc": 1000,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ogórek",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "śmietana 18%",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "koperek",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Ziemniaki obierz i ugotuj w osolonej wodzie.",
+      "Schab pokrój na 4 plastry, rozbij tłuczkiem i dopraw solą oraz pieprzem.",
+      "Panieruj kotlety w mące, roztrzepanym jajku i bułce tartej.",
+      "Smaż na rozgrzanym oleju po 4–5 minut z każdej strony.",
+      "Ogórki pokrój w plasterki i wymieszaj ze śmietaną, koperkiem i szczyptą soli."
+    ]
+  },
+  {
+    "id": "bigos",
+    "nazwa": "Bigos",
+    "kuchnia": "polska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 150,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "klasyk",
+      "na zapas"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "kapusta kiszona",
+        "ilosc": 1000,
+        "jednostka": "g",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "kapusta biała",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "łopatka wieprzowa",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "kiełbasa",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "boczek wędzony",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "grzyby suszone",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "koncentrat pomidorowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "ziele angielskie",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "liść laurowy",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "majeranek",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Grzyby namocz w gorącej wodzie na 30 minut, a potem pokrój.",
+      "Kapustę kiszoną odciśnij i posiekaj, białą poszatkuj; gotuj obie z grzybami, zielem i liśćmi laurowymi około 40 minut.",
+      "Mięso, kiełbasę i boczek pokrój w kostkę i podsmaż z posiekaną cebulą.",
+      "Dodaj mięso do kapusty razem z koncentratem i majerankiem, duś na małym ogniu około godziny.",
+      "Dopraw solą i pieprzem – bigos najlepiej smakuje odgrzewany."
+    ]
+  },
+  {
+    "id": "zupa-pomidorowa",
+    "nazwa": "Zupa pomidorowa z ryżem",
+    "kuchnia": "polska",
+    "posilek": [
+      "obiad"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 40,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "zupa"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "passata pomidorowa",
+        "ilosc": 700,
+        "jednostka": "g",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "kostka bulionowa warzywna",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pietruszka korzeń",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ryż biały",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "śmietana 18%",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "cukier",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Marchew, pietruszkę i cebulę obierz, pokrój i gotuj w 1,5 l wody z kostkami bulionowymi przez 20 minut.",
+      "Ryż ugotuj osobno.",
+      "Do zupy dodaj passatę, cukier i sól, gotuj jeszcze 10 minut.",
+      "Zahartuj śmietanę chochlą gorącej zupy i wlej do garnka.",
+      "Podawaj z ryżem, posypaną natką."
+    ]
+  },
+  {
+    "id": "placki-ziemniaczane",
+    "nazwa": "Placki ziemniaczane ze śmietaną",
+    "kuchnia": "polska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 40,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "smażone"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "ziemniaki",
+        "ilosc": 1200,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 40,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 100,
+        "jednostka": "ml",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "śmietana 18%",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      }
+    ],
+    "kroki": [
+      "Ziemniaki i cebulę zetrzyj na drobnej tarce i odlej nadmiar wody.",
+      "Dodaj jajka, mąkę, sól i pieprz, dokładnie wymieszaj.",
+      "Nakładaj łyżką placki na rozgrzany olej i smaż na złoto z obu stron.",
+      "Odsącz na ręczniku papierowym i podawaj ze śmietaną."
+    ]
+  },
+  {
+    "id": "kasza-gryczana-z-pieczarkami",
+    "nazwa": "Kasza gryczana z pieczarkami i cebulą",
+    "kuchnia": "polska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "kasza"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "kasza gryczana",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "pieczarki",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "majeranek",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "ogórki kiszone",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "konserwy-i-sloiki"
+      }
+    ],
+    "kroki": [
+      "Kaszę ugotuj w osolonej wodzie (2 części wody na 1 część kaszy) przez około 15 minut.",
+      "Cebulę pokrój w piórka, pieczarki w plasterki.",
+      "Podsmaż cebulę na oleju, dodaj pieczarki i smaż, aż odparuje woda.",
+      "Dopraw majerankiem, solą i pieprzem, wymieszaj z kaszą.",
+      "Posyp natką i podawaj z ogórkami kiszonymi."
+    ]
+  },
+  {
+    "id": "twarozek-z-rzodkiewka",
+    "nazwa": "Twarożek ze szczypiorkiem i rzodkiewką",
+    "kuchnia": "polska",
+    "posilek": [
+      "śniadanie",
+      "kolacja",
+      "przekąska"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 10,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "twaróg",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "jogurt naturalny",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "rzodkiewka",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "szczypiorek",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "chleb żytni",
+        "ilosc": 4,
+        "jednostka": "kromka",
+        "dzial": "pieczywo"
+      }
+    ],
+    "kroki": [
+      "Twaróg rozgnieć widelcem z jogurtem na gładką pastę.",
+      "Dodaj pokrojoną w kostkę rzodkiewkę i posiekany szczypiorek.",
+      "Dopraw solą i pieprzem, podawaj z chlebem."
+    ]
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "nazwa": "Spaghetti bolognese",
+    "kuchnia": "włoska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 45,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "makaron"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "makaron spaghetti",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "mięso mielone wołowe",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "seler naciowy",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "koncentrat pomidorowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "oregano suszone",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "parmezan",
+        "ilosc": 40,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      }
+    ],
+    "kroki": [
+      "Cebulę, marchew i seler drobno posiekaj i zeszklij na oliwie.",
+      "Dodaj czosnek i mięso, smaż, rozbijając grudki, aż się zrumieni.",
+      "Wlej pomidory, dodaj koncentrat i oregano, duś pod przykryciem 25 minut.",
+      "Makaron ugotuj al dente w osolonej wodzie.",
+      "Dopraw sos solą i pieprzem, wymieszaj z makaronem i posyp parmezanem."
+    ]
+  },
+  {
+    "id": "spaghetti-aglio-olio",
+    "nazwa": "Spaghetti aglio e olio",
+    "kuchnia": "włoska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 20,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "makaron",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "makaron spaghetti",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 6,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 100,
+        "jednostka": "ml",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "chili w płatkach",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Ugotuj makaron w mocno osolonej wodzie, zachowaj szklankę wody z gotowania.",
+      "Na oliwie powoli podgrzewaj czosnek pokrojony w plasterki i chili, nie przypalając go.",
+      "Dodaj odcedzony makaron i trochę wody z gotowania, energicznie wymieszaj.",
+      "Posyp posiekaną natką i od razu podawaj."
+    ]
+  },
+  {
+    "id": "risotto-z-pieczarkami",
+    "nazwa": "Risotto z pieczarkami",
+    "kuchnia": "włoska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 40,
+    "trudnosc": "średnie",
+    "tagi": [
+      "wege",
+      "ryż"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "ryż arborio",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "pieczarki",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "wino białe",
+        "ilosc": 150,
+        "jednostka": "ml",
+        "dzial": "napoje"
+      },
+      {
+        "nazwa": "kostka bulionowa warzywna",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 40,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "parmezan",
+        "ilosc": 60,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Rozpuść kostki w 1,2 l gorącej wody i trzymaj bulion na małym ogniu.",
+      "Na oliwie zeszklij cebulę z czosnkiem, dodaj pokrojone pieczarki i smaż 5 minut.",
+      "Wsyp ryż, smaż minutę, wlej wino i odparuj.",
+      "Dolewaj bulion po chochli, mieszając, aż ryż będzie kremowy i al dente (około 18 minut).",
+      "Zdejmij z ognia, wmieszaj masło i parmezan, dopraw i posyp natką."
+    ]
+  },
+  {
+    "id": "lasagne",
+    "nazwa": "Lasagne bolognese",
+    "kuchnia": "włoska",
+    "posilek": [
+      "obiad"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 90,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "zapiekanka",
+      "makaron"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "makaron lasagne",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "mięso mielone wołowe",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "passata pomidorowa",
+        "ilosc": 700,
+        "jednostka": "g",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "mleko",
+        "ilosc": 600,
+        "jednostka": "ml",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "gałka muszkatołowa",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "mozzarella",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "parmezan",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oregano suszone",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Podsmaż cebulę z czosnkiem na oliwie, dodaj mięso, a gdy się zrumieni – passatę i oregano; duś 20 minut.",
+      "Beszamel: roztop masło, wmieszaj mąkę, stopniowo wlewaj mleko i gotuj do zgęstnienia, dopraw solą i gałką.",
+      "W naczyniu żaroodpornym układaj warstwy: sos mięsny, płaty makaronu, beszamel i mozzarellę.",
+      "Na wierzch wyłóż beszamel i parmezan.",
+      "Piecz 40 minut w 180°C, przed krojeniem odstaw na 10 minut."
+    ]
+  },
+  {
+    "id": "frittata-z-warzywami",
+    "nazwa": "Frittata z cukinią i papryką",
+    "kuchnia": "włoska",
+    "posilek": [
+      "śniadanie",
+      "kolacja"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 25,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "jajka"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "jajka",
+        "ilosc": 5,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "cukinia",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "parmezan",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Cukinię i paprykę pokrój w kostkę i podsmaż na oliwie na patelni nadającej się do piekarnika.",
+      "Jajka roztrzep z parmezanem, solą i pieprzem.",
+      "Wlej jajka na warzywa, dodaj posiekaną dymkę i smaż na małym ogniu 5 minut.",
+      "Wstaw patelnię pod grzałkę piekarnika na 5 minut, aż wierzch się zetnie."
+    ]
+  },
+  {
+    "id": "minestrone",
+    "nazwa": "Minestrone",
+    "kuchnia": "włoska",
+    "posilek": [
+      "obiad"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 50,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "zupa"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "seler naciowy",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cukinia",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ziemniaki",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "fasola biała z puszki",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "makaron łokcie",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "kostka bulionowa warzywna",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "bazylia suszona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Na oliwie podsmaż posiekaną cebulę, marchew, seler i czosnek.",
+      "Dodaj pokrojone ziemniaki i cukinię, pomidory oraz 1,5 l wody z kostkami bulionowymi.",
+      "Gotuj 20 minut, potem dodaj makaron i odsączoną fasolę i gotuj kolejne 10 minut.",
+      "Dopraw bazylią, solą i pieprzem."
+    ]
+  },
+  {
+    "id": "bruschetta",
+    "nazwa": "Bruschetta z pomidorami",
+    "kuchnia": "włoska",
+    "posilek": [
+      "kolacja",
+      "przekąska"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 15,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "bagietka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 1,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "bazylia świeża",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ocet balsamiczny",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Pomidory pokrój w drobną kostkę i wymieszaj z porwaną bazylią, oliwą, octem i solą.",
+      "Bagietkę pokrój ukośnie na kromki i opiecz na patelni grillowej lub w piekarniku.",
+      "Natrzyj gorące grzanki przekrojonym czosnkiem i nałóż pomidory."
+    ]
+  },
+  {
+    "id": "penne-arrabbiata",
+    "nazwa": "Penne all'arrabbiata",
+    "kuchnia": "włoska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 25,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "makaron",
+      "ostre"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "makaron penne",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "chili w płatkach",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Na oliwie podgrzej posiekany czosnek i chili przez minutę.",
+      "Dodaj pomidory, posól i gotuj sos 15 minut, aż zgęstnieje.",
+      "Makaron ugotuj al dente i wymieszaj z sosem.",
+      "Posyp natką przed podaniem."
+    ]
+  },
+  {
+    "id": "salatka-caprese",
+    "nazwa": "Sałatka caprese",
+    "kuchnia": "włoska",
+    "posilek": [
+      "kolacja",
+      "przekąska"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 10,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "sałatka",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "pomidory",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "mozzarella",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "bazylia świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ocet balsamiczny",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Pomidory i mozzarellę pokrój w plastry grubości około 1 cm.",
+      "Układaj na talerzu na przemian, przekładając liśćmi bazylii.",
+      "Skrop oliwą i octem, posyp solą i pieprzem."
+    ]
+  },
+  {
+    "id": "kurczak-kung-pao",
+    "nazwa": "Kurczak kung pao",
+    "kuchnia": "chińska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "ostre",
+      "wok"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "pierś z kurczaka",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "orzeszki ziemne",
+        "ilosc": 60,
+        "jednostka": "g",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryczka chili",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sos sojowy",
+        "ilosc": 4,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "ocet ryżowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "cukier",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "skrobia kukurydziana",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ryż jaśminowy",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Ugotuj ryż.",
+      "Kurczaka pokrój w kostkę i wymieszaj z 1 łyżką sosu sojowego i skrobią.",
+      "W miseczce połącz resztę sosu sojowego, ocet, cukier i 3 łyżki wody.",
+      "Na mocno rozgrzanym oleju smaż kurczaka do zrumienienia, dodaj chili, czosnek, imbir i pokrojoną paprykę.",
+      "Wlej sos, dodaj orzeszki i dymkę, smaż minutę i podawaj z ryżem."
+    ]
+  },
+  {
+    "id": "smazony-ryz-z-jajkiem",
+    "nazwa": "Smażony ryż z jajkiem i groszkiem",
+    "kuchnia": "chińska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 20,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "ryż",
+      "szybkie",
+      "wok"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "ryż jaśminowy",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "groszek mrożony",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "mrozonki"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sos sojowy",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "olej sezamowy",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      }
+    ],
+    "kroki": [
+      "Ugotuj ryż (najlepiej dzień wcześniej) i ostudź.",
+      "Na rozgrzanym oleju usmaż roztrzepane jajka i przełóż na talerz.",
+      "Podsmaż marchew w drobnej kostce, czosnek i groszek.",
+      "Dodaj ryż i smaż, mieszając, 3–4 minuty, a potem wlej sos sojowy.",
+      "Wmieszaj jajka, posiekaną dymkę i olej sezamowy."
+    ]
+  },
+  {
+    "id": "tofu-po-syczuansku",
+    "nazwa": "Tofu po syczuańsku",
+    "kuchnia": "chińska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 25,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "ostre",
+      "wok"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "tofu",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "pieczarki",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 15,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sos sojowy",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "chili w płatkach",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "skrobia kukurydziana",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "olej sezamowy",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ryż jaśminowy",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Ugotuj ryż.",
+      "Tofu osusz i pokrój w kostkę, pieczarki w plasterki.",
+      "Na oleju podsmaż czosnek, imbir i chili, dodaj pieczarki i smaż 3 minuty.",
+      "Dodaj tofu, sos sojowy i skrobię rozmieszaną w 100 ml wody, gotuj delikatnie, aż sos zgęstnieje.",
+      "Skrop olejem sezamowym, posyp dymką i podawaj z ryżem."
+    ]
+  },
+  {
+    "id": "losos-teriyaki",
+    "nazwa": "Łosoś teriyaki z ryżem i brokułem",
+    "kuchnia": "japońska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 25,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "ryby",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "łosoś filet",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "ryby-i-owoce-morza"
+      },
+      {
+        "nazwa": "sos sojowy",
+        "ilosc": 4,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "mirin",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "miód",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 10,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sezam",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "ryż jaśminowy",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "brokuł",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      }
+    ],
+    "kroki": [
+      "Ugotuj ryż, a brokuł podziel na różyczki i ugotuj na parze.",
+      "Wymieszaj sos sojowy, mirin, miód i starty imbir.",
+      "Łososia pokrój na 4 kawałki i smaż na oleju skórą do dołu 4 minuty, potem odwróć.",
+      "Wlej sos i gotuj 2–3 minuty, polewając rybę, aż sos się zredukuje.",
+      "Podawaj z ryżem i brokułem, posyp sezamem."
+    ]
+  },
+  {
+    "id": "zupa-miso",
+    "nazwa": "Zupa miso z tofu",
+    "kuchnia": "japońska",
+    "posilek": [
+      "śniadanie",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 15,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "zupa",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "pasta miso",
+        "ilosc": 4,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "tofu",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "glony wakame",
+        "ilosc": 5,
+        "jednostka": "g",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pieczarki",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Wakame namocz w zimnej wodzie na 5 minut i odsącz.",
+      "Zagotuj 1 l wody z pokrojonymi w plasterki pieczarkami i gotuj 3 minuty.",
+      "Zmniejsz ogień, dodaj tofu w kostce i wakame.",
+      "Miso rozmieszaj z chochlą wywaru i wlej do garnka – nie gotuj już zupy.",
+      "Podawaj posypaną dymką."
+    ]
+  },
+  {
+    "id": "tamagoyaki",
+    "nazwa": "Omlet japoński tamagoyaki",
+    "kuchnia": "japońska",
+    "posilek": [
+      "śniadanie"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 15,
+    "trudnosc": "średnie",
+    "tagi": [
+      "wege",
+      "jajka"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "sos sojowy",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "mirin",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "cukier",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ryż jaśminowy",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Ugotuj ryż.",
+      "Jajka roztrzep z sosem sojowym, mirinem i cukrem.",
+      "Na lekko natłuszczonej patelni wylej cienką warstwę masy, a gdy się zetnie, zroluj ją na brzeg patelni.",
+      "Wlewaj kolejne warstwy, podnosząc rulon, aby masa wpłynęła pod spód, i zwijaj dalej.",
+      "Pokrój rulon w plastry i podawaj z ryżem."
+    ]
+  },
+  {
+    "id": "pad-thai-z-krewetkami",
+    "nazwa": "Pad thai z krewetkami",
+    "kuchnia": "tajska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "średnie",
+    "tagi": [
+      "ryby",
+      "makaron",
+      "wok"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "makaron ryżowy",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "krewetki",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "ryby-i-owoce-morza"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "kiełki fasoli mung",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "orzeszki ziemne",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sos rybny",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "limonka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cukier",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sos sriracha",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      }
+    ],
+    "kroki": [
+      "Makaron namocz w ciepłej wodzie według opakowania i odsącz.",
+      "Wymieszaj sos rybny, cukier, sok z połowy limonki i srirachę.",
+      "Na rozgrzanym oleju podsmaż czosnek i krewetki, aż się zaróżowią, zsuń na bok i usmaż jajka.",
+      "Dodaj makaron i sos, smaż 2 minuty, wmieszaj kiełki i dymkę.",
+      "Podawaj z posiekanymi orzeszkami i ćwiartkami limonki."
+    ]
+  },
+  {
+    "id": "czerwone-curry-z-kurczakiem",
+    "nazwa": "Czerwone curry z kurczakiem",
+    "kuchnia": "tajska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "ostre",
+      "curry"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "pierś z kurczaka",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "pasta curry czerwona",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "mleko kokosowe",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "fasolka szparagowa",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sos rybny",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "cukier",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "bazylia świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "limonka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ryż jaśminowy",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Ugotuj ryż.",
+      "Na oleju smaż pastę curry minutę, aż zacznie pachnieć.",
+      "Wlej mleko kokosowe, dodaj pokrojonego kurczaka i gotuj 8 minut.",
+      "Dodaj paprykę i fasolkę, gotuj kolejne 5 minut, dopraw sosem rybnym, cukrem i sokiem z limonki.",
+      "Podawaj z ryżem i bazylią."
+    ]
+  },
+  {
+    "id": "tom-kha-z-tofu",
+    "nazwa": "Zupa tom kha z tofu",
+    "kuchnia": "tajska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "zupa"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "mleko kokosowe",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "tofu",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "pieczarki",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "trawa cytrynowa",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "limonka",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryczka chili",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sos sojowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "kostka bulionowa warzywna",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cukier",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Zagotuj 500 ml wody z kostką bulionową, rozgniecioną trawą cytrynową i plastrami imbiru, gotuj 10 minut.",
+      "Wlej mleko kokosowe, dodaj pieczarki i chili, gotuj 5 minut.",
+      "Dodaj tofu w kostce, sos sojowy i cukier, podgrzej.",
+      "Zdejmij z ognia, dopraw sokiem z limonek i posyp kolendrą (trawy cytrynowej się nie je)."
+    ]
+  },
+  {
+    "id": "bibimbap",
+    "nazwa": "Bibimbap z wołowiną",
+    "kuchnia": "koreańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 45,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "ryż"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "ryż biały",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "rostbef wołowy",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "szpinak świeży",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cukinia",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kiełki fasoli mung",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "gochujang",
+        "ilosc": 4,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "sos sojowy",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "olej sezamowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sezam",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      }
+    ],
+    "kroki": [
+      "Ugotuj ryż.",
+      "Wołowinę pokrój w cienkie paski, zamarynuj w sosie sojowym z czosnkiem i usmaż na oleju.",
+      "Osobno podsmaż marchew i cukinię w słupkach, krótko podduś szpinak i sparz kiełki; dopraw olejem sezamowym.",
+      "Usmaż jajka sadzone.",
+      "Do misek nałóż ryż, ułóż na nim warzywa, mięso i jajko, podawaj z gochujang i sezamem."
+    ]
+  },
+  {
+    "id": "bulgogi",
+    "nazwa": "Bulgogi – marynowana wołowina",
+    "kuchnia": "koreańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 40,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "grill"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "rostbef wołowy",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "sos sojowy",
+        "ilosc": 5,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "cukier",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej sezamowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 4,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 15,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "jabłka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sezam",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "ryż biały",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "sałata",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Mięso pokrój w bardzo cienkie plastry (łatwiej, gdy jest lekko zamrożone).",
+      "Zetrzyj jabłko, czosnek i imbir, wymieszaj z sosem sojowym, cukrem i olejem sezamowym.",
+      "Zamarynuj mięso z pokrojoną cebulą na co najmniej 20 minut.",
+      "Smaż partiami na bardzo gorącej patelni 2–3 minuty.",
+      "Podawaj z ryżem, liśćmi sałaty, dymką i sezamem."
+    ]
+  },
+  {
+    "id": "ryz-z-kimchi",
+    "nazwa": "Smażony ryż z kimchi",
+    "kuchnia": "koreańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 20,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "ryby",
+      "ryż",
+      "ostre",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "ryż biały",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "kimchi",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "gochujang",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "sos sojowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "olej sezamowy",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      }
+    ],
+    "kroki": [
+      "Ugotuj ryż i ostudź.",
+      "Kimchi posiekaj i podsmaż na oleju 3 minuty.",
+      "Dodaj ryż, gochujang i sos sojowy, smaż, mieszając, 4 minuty.",
+      "Usmaż jajka sadzone.",
+      "Podawaj ryż z jajkiem, dymką i odrobiną oleju sezamowego."
+    ]
+  },
+  {
+    "id": "kurczak-tikka-masala",
+    "nazwa": "Kurczak tikka masala",
+    "kuchnia": "indyjska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 50,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "curry"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "pierś z kurczaka",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "jogurt naturalny",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "garam masala",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kurkuma",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka słodka mielona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "passata pomidorowa",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "śmietana 30%",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ryż basmati",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Kurczaka pokrój w kostkę i zamarynuj w jogurcie z połową przypraw i solą (min. 20 minut).",
+      "Obsmaż kurczaka na patelni do zrumienienia i odłóż.",
+      "Na maśle zeszklij cebulę, dodaj czosnek, imbir i resztę przypraw.",
+      "Wlej passatę, gotuj 10 minut, dodaj śmietanę i kurczaka, duś 10 minut.",
+      "Podawaj z ryżem basmati i kolendrą."
+    ]
+  },
+  {
+    "id": "dal-z-czerwonej-soczewicy",
+    "nazwa": "Dal z czerwonej soczewicy",
+    "kuchnia": "indyjska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 35,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "curry",
+      "strączki"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "soczewica czerwona",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "mleko kokosowe",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kurkuma",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "garam masala",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "szpinak świeży",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cytryna",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "ryż basmati",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Na oleju podsmaż cebulę, potem czosnek, imbir i przyprawy.",
+      "Dodaj opłukaną soczewicę, pomidory, mleko kokosowe i 400 ml wody.",
+      "Gotuj 20 minut, aż soczewica się rozpadnie, mieszając od czasu do czasu.",
+      "Wmieszaj szpinak, dopraw solą i sokiem z cytryny.",
+      "Podawaj z ryżem basmati."
+    ]
+  },
+  {
+    "id": "chana-masala",
+    "nazwa": "Chana masala",
+    "kuchnia": "indyjska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 35,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "curry",
+      "strączki"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "ciecierzyca z puszki",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "garam masala",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kolendra mielona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kurkuma",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka ostra mielona",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cytryna",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ryż basmati",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Cebulę posiekaj drobno i smaż na oleju 8 minut, aż się zrumieni.",
+      "Dodaj czosnek, imbir i wszystkie przyprawy, smaż minutę.",
+      "Dodaj pomidory i odsączoną ciecierzycę, gotuj 15 minut, lekko rozgniatając część ciecierzycy.",
+      "Dopraw solą i sokiem z cytryny, posyp kolendrą.",
+      "Podawaj z ryżem basmati."
+    ]
+  },
+  {
+    "id": "palak-paneer",
+    "nazwa": "Palak paneer",
+    "kuchnia": "indyjska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 35,
+    "trudnosc": "średnie",
+    "tagi": [
+      "wege",
+      "curry"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "paneer",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "szpinak mrożony",
+        "ilosc": 450,
+        "jednostka": "g",
+        "dzial": "mrozonki"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 15,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryczka chili",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "garam masala",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "śmietana 30%",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "ryż basmati",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Szpinak rozmroź i zmiksuj na gładko.",
+      "Paneer pokrój w kostkę i podsmaż na połowie masła, odłóż.",
+      "Na reszcie masła podsmaż kmin, cebulę, czosnek, imbir i chili.",
+      "Dodaj szpinak i garam masalę, gotuj 5 minut, wmieszaj śmietanę i paneer.",
+      "Dopraw solą i podawaj z ryżem."
+    ]
+  },
+  {
+    "id": "aloo-gobi",
+    "nazwa": "Aloo gobi – ziemniaki z kalafiorem",
+    "kuchnia": "indyjska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 40,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "curry"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "ziemniaki",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kalafior",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 15,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kurkuma",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "garam masala",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Ziemniaki pokrój w kostkę, kalafior podziel na małe różyczki.",
+      "Na oleju podsmaż kmin, cebulę, czosnek i imbir.",
+      "Dodaj ziemniaki, kalafior, kurkumę i sól, smaż 5 minut.",
+      "Dodaj pokrojone pomidory i 100 ml wody, duś pod przykryciem 20 minut.",
+      "Posyp garam masalą i kolendrą."
+    ]
+  },
+  {
+    "id": "biryani-z-kurczakiem",
+    "nazwa": "Biryani z kurczakiem",
+    "kuchnia": "indyjska",
+    "posilek": [
+      "obiad"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 75,
+    "trudnosc": "trudne",
+    "tagi": [
+      "mięsne",
+      "ryż"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "udka z kurczaka",
+        "ilosc": 800,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "ryż basmati",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "jogurt naturalny",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 4,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "imbir świeży",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "garam masala",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kurkuma",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "cynamon",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "liść laurowy",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 40,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mięta świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      }
+    ],
+    "kroki": [
+      "Mięso z udek pokrój i zamarynuj w jogurcie z czosnkiem, imbirem, garam masalą, kurkumą i solą (min. 30 minut).",
+      "Cebulę pokrój w piórka i smaż na oleju na ciemnozłoty kolor; połowę odłóż.",
+      "Ryż gotuj 5 minut z liśćmi laurowymi i cynamonem, odcedź.",
+      "W garnku z cebulą obsmaż kurczaka 10 minut, przykryj ryżem, ziołami, resztą cebuli i masłem.",
+      "Przykryj szczelnie i duś na bardzo małym ogniu 25 minut."
+    ]
+  },
+  {
+    "id": "masala-omlet",
+    "nazwa": "Masala omlet",
+    "kuchnia": "indyjska",
+    "posilek": [
+      "śniadanie"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 15,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "jajka",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryczka chili",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.25,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kurkuma",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "tortille pszenne",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      }
+    ],
+    "kroki": [
+      "Cebulę, pomidor, chili i kolendrę drobno posiekaj.",
+      "Jajka roztrzep z kurkumą i solą, dodaj warzywa.",
+      "Wylej na rozgrzany olej i smaż 2–3 minuty, przewróć i smaż jeszcze minutę.",
+      "Podawaj z podgrzanymi plackami."
+    ]
+  },
+  {
+    "id": "tacos-z-wolowina",
+    "nazwa": "Tacos z wołowiną",
+    "kuchnia": "meksykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "street food"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "tortille kukurydziane",
+        "ilosc": 12,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "mięso mielone wołowe",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka wędzona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oregano suszone",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sałata",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ser cheddar",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "śmietana 18%",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "limonka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Na oleju podsmaż posiekaną cebulę i czosnek.",
+      "Dodaj mięso i przyprawy, smaż 8–10 minut, dolewając odrobinę wody, aż będzie soczyste.",
+      "Pomidory pokrój w kostkę, sałatę poszatkuj, ser zetrzyj.",
+      "Tortille podgrzej na suchej patelni.",
+      "Nakładaj mięso, warzywa, ser i śmietanę, skrop limonką."
+    ]
+  },
+  {
+    "id": "chili-con-carne",
+    "nazwa": "Chili con carne",
+    "kuchnia": "meksykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 60,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "ostre",
+      "na zapas"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "mięso mielone wołowe",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "fasola czerwona z puszki",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka wędzona",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "chili w płatkach",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "koncentrat pomidorowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "ryż biały",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Na oleju podsmaż cebulę, czosnek i pokrojoną paprykę.",
+      "Dodaj mięso i smaż, aż się zrumieni.",
+      "Dodaj przyprawy i koncentrat, smaż minutę, potem wlej pomidory.",
+      "Duś 30 minut, dodaj odsączoną fasolę i gotuj kolejne 10 minut.",
+      "Dopraw solą i podawaj z ryżem."
+    ]
+  },
+  {
+    "id": "chili-sin-carne",
+    "nazwa": "Chili sin carne z batatem",
+    "kuchnia": "meksykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 50,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "ostre",
+      "strączki"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "fasola czerwona z puszki",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "fasola czarna z puszki",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "kukurydza z puszki",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "batat",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka wędzona",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "chili w płatkach",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Na oleju podsmaż cebulę, czosnek i paprykę.",
+      "Dodaj batata w kostce i przyprawy, smaż 3 minuty.",
+      "Wlej pomidory i 200 ml wody, gotuj 20 minut, aż batat zmięknie.",
+      "Dodaj odsączoną fasolę i kukurydzę, gotuj 10 minut.",
+      "Dopraw solą i posyp kolendrą."
+    ]
+  },
+  {
+    "id": "huevos-rancheros",
+    "nazwa": "Huevos rancheros",
+    "kuchnia": "meksykańska",
+    "posilek": [
+      "śniadanie"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 25,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "jajka"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "tortille kukurydziane",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "fasola czarna z puszki",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 1,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryczka chili",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "awokado",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "feta",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.25,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Na oleju podsmaż cebulę, czosnek i chili, dodaj pomidory i kmin, gotuj 10 minut.",
+      "Fasolę podgrzej i lekko rozgnieć.",
+      "Usmaż jajka sadzone, a tortille podgrzej na suchej patelni.",
+      "Na tortillach rozsmaruj fasolę, połóż jajko i polej salsą.",
+      "Posyp pokruszoną fetą, kolendrą i dodaj plastry awokado."
+    ]
+  },
+  {
+    "id": "quesadilla-z-kurczakiem",
+    "nazwa": "Quesadilla z kurczakiem",
+    "kuchnia": "meksykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 25,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "tortille pszenne",
+        "ilosc": 8,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "pierś z kurczaka",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "ser cheddar",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kukurydza z puszki",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka wędzona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "śmietana 18%",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Kurczaka pokrój w paski, dopraw przyprawami i solą, usmaż na oleju.",
+      "Paprykę pokrój w kostkę, ser zetrzyj, kukurydzę odsącz.",
+      "Na połowie tortilli rozłóż ser, kurczaka, paprykę, kukurydzę i dymkę, przykryj drugą tortillą.",
+      "Smaż na suchej patelni po 2 minuty z każdej strony, aż ser się roztopi.",
+      "Pokrój na trójkąty i podawaj ze śmietaną."
+    ]
+  },
+  {
+    "id": "burrito-bowl",
+    "nazwa": "Burrito bowl z fasolą",
+    "kuchnia": "meksykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 35,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "miska",
+      "strączki"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "ryż biały",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "fasola czarna z puszki",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "kukurydza z puszki",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "awokado",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czerwona cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "limonka",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka wędzona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sałata rzymska",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Ugotuj ryż i wymieszaj z sokiem z jednej limonki i połową kolendry.",
+      "Fasolę podgrzej na oliwie z kminem i papryką wędzoną.",
+      "Przygotuj salsę: pomidory, cebula, reszta kolendry, sok z limonki i sól.",
+      "Do misek nałóż sałatę, ryż, fasolę, kukurydzę, salsę i plastry awokado."
+    ]
+  },
+  {
+    "id": "fajitas-z-kurczakiem",
+    "nazwa": "Fajitas z kurczakiem",
+    "kuchnia": "meksykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "wok"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "pierś z kurczaka",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka zielona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "tortille pszenne",
+        "ilosc": 8,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "limonka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka wędzona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oregano suszone",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "śmietana 18%",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Kurczaka pokrój w paski i wymieszaj z przyprawami, czosnkiem, sokiem z limonki i solą.",
+      "Paprykę i cebulę pokrój w paski.",
+      "Na bardzo gorącej patelni usmaż kurczaka, potem warzywa, aż lekko zmiękną.",
+      "Połącz wszystko i podawaj w ciepłych tortillach ze śmietaną."
+    ]
+  },
+  {
+    "id": "enchiladas-z-fasola",
+    "nazwa": "Enchiladas z fasolą i kukurydzą",
+    "kuchnia": "meksykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 50,
+    "trudnosc": "średnie",
+    "tagi": [
+      "wege",
+      "zapiekanka"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "tortille kukurydziane",
+        "ilosc": 8,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "fasola czarna z puszki",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "kukurydza z puszki",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "passata pomidorowa",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka wędzona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "chili w płatkach",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "ser cheddar",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Na oleju podsmaż cebulę i czosnek, dodaj przyprawy i passatę, gotuj sos 10 minut.",
+      "Fasolę i kukurydzę odsącz, wymieszaj z 3 łyżkami sosu i połową sera.",
+      "Tortille napełnij farszem, zwiń i ułóż w naczyniu żaroodpornym.",
+      "Polej resztą sosu, posyp serem i piecz 20 minut w 190°C.",
+      "Posyp kolendrą przed podaniem."
+    ]
+  },
+  {
+    "id": "guacamole-z-nachosami",
+    "nazwa": "Guacamole z nachosami",
+    "kuchnia": "meksykańska",
+    "posilek": [
+      "przekąska",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 10,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "dip",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "awokado",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "limonka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czerwona cebula",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryczka chili",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "nachosy kukurydziane",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "inne"
+      }
+    ],
+    "kroki": [
+      "Awokado przekrój, wyjmij pestki i rozgnieć miąższ widelcem.",
+      "Dodaj sok z limonki, drobno posiekaną cebulę, chili, pomidor bez gniazd nasiennych i kolendrę.",
+      "Dopraw solą i podawaj od razu z nachosami."
+    ]
+  },
+  {
+    "id": "szakszuka",
+    "nazwa": "Szakszuka",
+    "kuchnia": "bliskowschodnia",
+    "posilek": [
+      "śniadanie",
+      "kolacja"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 25,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "jajka"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka słodka mielona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "chili w płatkach",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 0.25,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pita",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      }
+    ],
+    "kroki": [
+      "Na oliwie podsmaż cebulę i paprykę pokrojone w kostkę, dodaj czosnek i przyprawy.",
+      "Wlej pomidory, posól i gotuj 10 minut, aż sos zgęstnieje.",
+      "Zrób w sosie wgłębienia i wbij do nich jajka.",
+      "Przykryj i gotuj na małym ogniu 5–7 minut, aż białka się zetną.",
+      "Posyp natką i podawaj z pitą."
+    ]
+  },
+  {
+    "id": "hummus-z-pita",
+    "nazwa": "Hummus z pitą i warzywami",
+    "kuchnia": "bliskowschodnia",
+    "posilek": [
+      "przekąska",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 15,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "dip",
+      "strączki"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "ciecierzyca z puszki",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "tahini",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cytryna",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 1,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka słodka mielona",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pita",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ogórek",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Ciecierzycę odsącz, zachowując trochę zalewy.",
+      "Zmiksuj ciecierzycę z tahini, sokiem z cytryny, czosnkiem, kminem, solą i 2–3 łyżkami zalewy na gładką pastę.",
+      "Przełóż do miski, polej oliwą i posyp papryką.",
+      "Podawaj z ciepłą pitą oraz marchewką i ogórkiem pokrojonymi w słupki."
+    ]
+  },
+  {
+    "id": "falafel",
+    "nazwa": "Falafel z sosem tahini",
+    "kuchnia": "bliskowschodnia",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 45,
+    "trudnosc": "średnie",
+    "tagi": [
+      "wegańskie",
+      "strączki",
+      "smażone"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "ciecierzyca z puszki",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 1,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kolendra świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kolendra mielona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 40,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "proszek do pieczenia",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 300,
+        "jednostka": "ml",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pita",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "tahini",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "sałata",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Ciecierzycę dokładnie odsącz i osusz ręcznikiem.",
+      "Zmiksuj ją pulsacyjnie z cebulą, czosnkiem, ziołami i przyprawami na grubą masę, dodaj mąkę i proszek do pieczenia.",
+      "Formuj kulki wielkości orzecha włoskiego i lekko je spłaszcz.",
+      "Smaż w głębokim oleju 3–4 minuty, aż będą złote.",
+      "Tahini rozmieszaj z wodą i solą na sos; podawaj falafle w picie z sałatą i pomidorem."
+    ]
+  },
+  {
+    "id": "salatka-grecka",
+    "nazwa": "Sałatka grecka",
+    "kuchnia": "śródziemnomorska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 15,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "sałatka",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "pomidory",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ogórek",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka zielona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czerwona cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwki",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "feta",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 4,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ocet winny",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "oregano suszone",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Pomidory pokrój w ósemki, ogórka w półplasterki, paprykę w paski, cebulę w piórka.",
+      "Dodaj oliwki i wymieszaj z oliwą, octem i solą.",
+      "Na wierzch połóż fetę w kawałku lub pokruszoną i posyp oregano."
+    ]
+  },
+  {
+    "id": "tabbouleh",
+    "nazwa": "Tabbouleh",
+    "kuchnia": "bliskowschodnia",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 25,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "sałatka"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "bulgur",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 2,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "mięta świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ogórek",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula dymka",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cytryna",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 5,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Bulgur zalej wrzącą wodą (1:1,5), przykryj na 15 minut i ostudź.",
+      "Natkę i miętę bardzo drobno posiekaj, pomidory i ogórka pokrój w drobną kostkę.",
+      "Wymieszaj wszystko z dymką, sokiem z cytryn, oliwą, solą i pieprzem.",
+      "Odstaw na 10 minut, żeby smaki się przegryzły."
+    ]
+  },
+  {
+    "id": "kurczak-shawarma",
+    "nazwa": "Shawarma z kurczaka",
+    "kuchnia": "bliskowschodnia",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 40,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "street food"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "udka z kurczaka",
+        "ilosc": 700,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "jogurt naturalny",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 4,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cytryna",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kmin rzymski",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka słodka mielona",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kurkuma",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "cynamon",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "pita",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ogórek",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czerwona cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Mięso z udek (bez kości) zamarynuj w połowie jogurtu z 3 ząbkami czosnku, sokiem z połowy cytryny, przyprawami, oliwą i solą – min. 30 minut.",
+      "Piecz w 220°C przez 25 minut lub smaż na patelni grillowej, potem pokrój w paski.",
+      "Resztę jogurtu wymieszaj z ostatnim ząbkiem czosnku i sokiem z cytryny.",
+      "Podawaj w picie z pomidorem, ogórkiem, cebulą i sosem."
+    ]
+  },
+  {
+    "id": "musaka",
+    "nazwa": "Musaka",
+    "kuchnia": "śródziemnomorska",
+    "posilek": [
+      "obiad"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 100,
+    "trudnosc": "trudne",
+    "tagi": [
+      "mięsne",
+      "zapiekanka"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "bakłażan",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ziemniaki",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "mięso mielone wołowe",
+        "ilosc": 500,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cynamon",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oregano suszone",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "mleko",
+        "ilosc": 500,
+        "jednostka": "ml",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "parmezan",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "gałka muszkatołowa",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 5,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Bakłażany pokrój w plastry, posól, odstaw na 20 minut, osusz i upiecz posmarowane oliwą (200°C, 20 minut).",
+      "Ziemniaki pokrój w plastry i podgotuj 5 minut.",
+      "Na oliwie podsmaż cebulę, czosnek i mięso, dodaj pomidory, cynamon i oregano, duś 15 minut.",
+      "Przygotuj beszamel z masła, mąki i mleka, zdejmij z ognia i wmieszaj jajko, parmezan i gałkę.",
+      "Ułóż warstwy: ziemniaki, bakłażan, mięso, bakłażan, beszamel – piecz 45 minut w 180°C."
+    ]
+  },
+  {
+    "id": "jogurt-grecki-z-miodem",
+    "nazwa": "Jogurt grecki z miodem, orzechami i borówkami",
+    "kuchnia": "śródziemnomorska",
+    "posilek": [
+      "śniadanie",
+      "przekąska"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 5,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "słodkie",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "jogurt grecki",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "miód",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "orzechy włoskie",
+        "ilosc": 40,
+        "jednostka": "g",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "borówki",
+        "ilosc": 125,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Orzechy upraż na suchej patelni i posiekaj.",
+      "Jogurt przełóż do misek.",
+      "Dodaj borówki i orzechy, polej miodem."
+    ]
+  },
+  {
+    "id": "losos-pieczony-z-warzywami",
+    "nazwa": "Łosoś pieczony z cukinią i pomidorkami",
+    "kuchnia": "śródziemnomorska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 35,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "ryby",
+      "z piekarnika"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "łosoś filet",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "ryby-i-owoce-morza"
+      },
+      {
+        "nazwa": "cukinia",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidorki koktajlowe",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czerwona cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwki",
+        "ilosc": 80,
+        "jednostka": "g",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "cytryna",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "oregano suszone",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kuskus",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Nagrzej piekarnik do 200°C.",
+      "Cukinię pokrój w półplasterki, cebulę w piórka, wymieszaj z pomidorkami, oliwkami, czosnkiem, oliwą, oregano i solą.",
+      "Piecz warzywa 10 minut, potem połóż na nich porcje łososia, skrop cytryną i piecz kolejne 15 minut.",
+      "Kuskus zalej taką samą objętością osolonego wrzątku i przykryj na 5 minut.",
+      "Podawaj rybę z warzywami i kuskusem."
+    ]
+  },
+  {
+    "id": "tzatziki-z-warzywami",
+    "nazwa": "Tzatziki z warzywami",
+    "kuchnia": "śródziemnomorska",
+    "posilek": [
+      "przekąska"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 15,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "dip",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "jogurt grecki",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "ogórek",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "koperek",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ocet winny",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Ogórka zetrzyj na grubej tarce, posól i po 10 minutach mocno odciśnij.",
+      "Wymieszaj jogurt z ogórkiem, przeciśniętym czosnkiem, posiekanym koperkiem, oliwą i octem.",
+      "Podawaj z marchewką i papryką pokrojonymi w słupki."
+    ]
+  },
+  {
+    "id": "omlet-z-ziolami",
+    "nazwa": "Omlet francuski z ziołami",
+    "kuchnia": "francuska",
+    "posilek": [
+      "śniadanie",
+      "kolacja"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 10,
+    "trudnosc": "średnie",
+    "tagi": [
+      "wege",
+      "jajka",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "szczypiorek",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "natka pietruszki",
+        "ilosc": 0.25,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "bagietka",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      }
+    ],
+    "kroki": [
+      "Jajka roztrzep z solą, pieprzem i posiekanymi ziołami (osobno dla każdej porcji).",
+      "Na średnim ogniu roztop połowę masła.",
+      "Wlej jajka i mieszaj szybko, potrząsając patelnią, aż się zetną, ale będą kremowe w środku.",
+      "Zwiń omlet na talerz i podawaj z bagietką."
+    ]
+  },
+  {
+    "id": "croque-monsieur",
+    "nazwa": "Croque monsieur",
+    "kuchnia": "francuska",
+    "posilek": [
+      "śniadanie",
+      "kolacja"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 20,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "zapiekanka"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "chleb tostowy",
+        "ilosc": 4,
+        "jednostka": "kromka",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "szynka",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "ser gruyère",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 10,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "mleko",
+        "ilosc": 150,
+        "jednostka": "ml",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "musztarda dijon",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "gałka muszkatołowa",
+        "ilosc": 1,
+        "jednostka": "szczypta",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Z połowy masła, mąki i mleka ugotuj gęsty beszamel, dopraw gałką.",
+      "Kromki posmaruj musztardą, przełóż szynką i połową sera.",
+      "Na wierzch wyłóż beszamel i resztę sera.",
+      "Zapiekaj w 220°C przez 8–10 minut, aż ser się zrumieni."
+    ]
+  },
+  {
+    "id": "ratatouille",
+    "nazwa": "Ratatouille",
+    "kuchnia": "francuska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 60,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "duszone"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "bakłażan",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cukinia",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory krojone w puszce",
+        "ilosc": 1,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "tymianek suszony",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 5,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "bazylia świeża",
+        "ilosc": 0.5,
+        "jednostka": "pęczek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Wszystkie warzywa pokrój w kostkę 2 cm.",
+      "Bakłażana i cukinię obsmaż partiami na oliwie i odłóż.",
+      "Na reszcie oliwy podsmaż cebulę, czosnek i paprykę, dodaj pomidory z puszki i świeże.",
+      "Dodaj obsmażone warzywa i tymianek, duś pod przykryciem 30 minut.",
+      "Dopraw solą i pieprzem, posyp bazylią."
+    ]
+  },
+  {
+    "id": "zupa-cebulowa",
+    "nazwa": "Francuska zupa cebulowa",
+    "kuchnia": "francuska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 75,
+    "trudnosc": "średnie",
+    "tagi": [
+      "wege",
+      "zupa"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "cebula",
+        "ilosc": 6,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 50,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "wino białe",
+        "ilosc": 150,
+        "jednostka": "ml",
+        "dzial": "napoje"
+      },
+      {
+        "nazwa": "kostka bulionowa warzywna",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "tymianek suszony",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "liść laurowy",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "bagietka",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "ser gruyère",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "cukier",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Cebulę pokrój w cienkie piórka i duś na maśle z cukrem około 40 minut, aż się skarmelizuje.",
+      "Dodaj mąkę, smaż minutę i wlej wino.",
+      "Dolej 1,2 l wody z kostkami, dodaj tymianek i liść laurowy, gotuj 20 minut.",
+      "Zupę przelej do żaroodpornych miseczek, połóż na niej grzanki z bagietki i posyp serem.",
+      "Zapiekaj pod grillem, aż ser się roztopi i zrumieni."
+    ]
+  },
+  {
+    "id": "quiche-lorraine",
+    "nazwa": "Quiche lorraine",
+    "kuchnia": "francuska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 75,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "tarta"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 125,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "boczek wędzony",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "śmietana 30%",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mleko",
+        "ilosc": 100,
+        "jednostka": "ml",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "ser gruyère",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "gałka muszkatołowa",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Mąkę posiekaj z zimnym masłem, szczyptą soli, 1 jajkiem i 2 łyżkami zimnej wody, schłodź ciasto 30 minut.",
+      "Wyłóż formę ciastem, nakłuj i podpiecz 15 minut w 190°C.",
+      "Boczek pokrój w paski i podsmaż.",
+      "Wymieszaj 3 jajka ze śmietaną, mlekiem, startym serem, gałką, solą i pieprzem.",
+      "Rozłóż boczek na cieście, zalej masą i piecz 30 minut, aż się zetnie."
+    ]
+  },
+  {
+    "id": "boeuf-bourguignon",
+    "nazwa": "Wołowina po burgundzku",
+    "kuchnia": "francuska",
+    "posilek": [
+      "obiad"
+    ],
+    "porcjeBazowe": 6,
+    "czasMin": 180,
+    "trudnosc": "trudne",
+    "tagi": [
+      "mięsne",
+      "duszone",
+      "na zapas"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "wołowina gulaszowa",
+        "ilosc": 1000,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "boczek wędzony",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "wino czerwone",
+        "ilosc": 750,
+        "jednostka": "ml",
+        "dzial": "napoje"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 3,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pieczarki",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "koncentrat pomidorowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "kostka bulionowa wołowa",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "tymianek suszony",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "liść laurowy",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "ziemniaki",
+        "ilosc": 1000,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Wołowinę osusz, oprósz mąką i obsmaż partiami na oleju; odłóż.",
+      "Podsmaż boczek, cebulę, marchew i czosnek, dodaj koncentrat.",
+      "Wlej wino i 300 ml wody z kostką, dodaj mięso, tymianek i liście laurowe.",
+      "Duś pod przykryciem na małym ogniu 2,5 godziny.",
+      "Pieczarki podsmaż na maśle i dodaj pod koniec; podawaj z gotowanymi ziemniakami."
+    ]
+  },
+  {
+    "id": "kurczak-dijon",
+    "nazwa": "Kurczak w sosie musztardowym",
+    "kuchnia": "francuska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 35,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "sos"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "pierś z kurczaka",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "musztarda dijon",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "śmietana 30%",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "wino białe",
+        "ilosc": 100,
+        "jednostka": "ml",
+        "dzial": "napoje"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "tymianek suszony",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "fasolka szparagowa",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ziemniaki",
+        "ilosc": 800,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      }
+    ],
+    "kroki": [
+      "Ziemniaki ugotuj w osolonej wodzie, fasolkę ugotuj na parze.",
+      "Kurczaka pokrój na kotlety, dopraw i obsmaż na oleju z masłem po 5 minut z każdej strony; odłóż.",
+      "Na tej samej patelni podsmaż cebulę i czosnek, wlej wino i odparuj do połowy.",
+      "Dodaj śmietanę, musztardę i tymianek, włóż kurczaka i gotuj 5 minut.",
+      "Podawaj z ziemniakami i fasolką."
+    ]
+  },
+  {
+    "id": "salatka-nicejska",
+    "nazwa": "Sałatka nicejska",
+    "kuchnia": "francuska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "ryby",
+      "sałatka"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "tuńczyk w puszce",
+        "ilosc": 2,
+        "jednostka": "puszka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "ziemniaki",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "fasolka szparagowa",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sałata",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwki",
+        "ilosc": 80,
+        "jednostka": "g",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "czerwona cebula",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 4,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ocet winny",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "musztarda dijon",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Ziemniaki ugotuj w mundurkach, obierz i pokrój.",
+      "Fasolkę gotuj 5 minut, jajka ugotuj na twardo (9 minut).",
+      "Wymieszaj oliwę, ocet, musztardę i sól na winegret.",
+      "Na sałacie ułóż ziemniaki, fasolkę, pomidory, ćwiartki jajek, tuńczyka, oliwki i cebulę.",
+      "Polej winegretem tuż przed podaniem."
+    ]
+  },
+  {
+    "id": "tosty-francuskie",
+    "nazwa": "Tosty francuskie z owocami",
+    "kuchnia": "francuska",
+    "posilek": [
+      "śniadanie"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 15,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "słodkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "chleb tostowy",
+        "ilosc": 4,
+        "jednostka": "kromka",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mleko",
+        "ilosc": 150,
+        "jednostka": "ml",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "cukier waniliowy",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "cynamon",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 20,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "owoce leśne mrożone",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "mrozonki"
+      },
+      {
+        "nazwa": "syrop klonowy",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "inne"
+      }
+    ],
+    "kroki": [
+      "Roztrzep jajka z mlekiem, cukrem waniliowym i cynamonem.",
+      "Namocz kromki w masie z obu stron.",
+      "Smaż na maśle na złoto, po 2 minuty z każdej strony.",
+      "Owoce podgrzej w rondelku i podawaj na tostach z syropem klonowym."
+    ]
+  },
+  {
+    "id": "pancakes-z-borowkami",
+    "nazwa": "Pancakes z borówkami",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "śniadanie"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 25,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "słodkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "mleko",
+        "ilosc": 300,
+        "jednostka": "ml",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "cukier",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "proszek do pieczenia",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "szczypta",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "borówki",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "syrop klonowy",
+        "ilosc": 4,
+        "jednostka": "łyżka",
+        "dzial": "inne"
+      }
+    ],
+    "kroki": [
+      "Wymieszaj mąkę, cukier, proszek i sól.",
+      "Dodaj mleko, jajka i roztopione masło, wymieszaj tylko do połączenia.",
+      "Smaż niewielkie placki na lekko natłuszczonej patelni, aż na wierzchu pojawią się bąbelki, i przewróć.",
+      "Podawaj z borówkami i syropem klonowym."
+    ]
+  },
+  {
+    "id": "burgery-wolowe",
+    "nazwa": "Burgery wołowe",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "średnie",
+    "tagi": [
+      "mięsne",
+      "grill"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "mięso mielone wołowe",
+        "ilosc": 600,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "bułki do burgerów",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "ser cheddar",
+        "ilosc": 80,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "sałata",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "czerwona cebula",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ogórki kiszone",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "ketchup",
+        "ilosc": 4,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "musztarda",
+        "ilosc": 2,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "majonez",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      }
+    ],
+    "kroki": [
+      "Mięso podziel na 4 części i uformuj płaskie kotlety nieco większe od bułek; dopraw solą i pieprzem.",
+      "Smaż na bardzo gorącej patelni lub grillu po 3–4 minuty z każdej strony, pod koniec połóż na nich ser.",
+      "Bułki przekrój i opiecz.",
+      "Składaj burgery z sosami, sałatą, pomidorem, cebulą i ogórkiem."
+    ]
+  },
+  {
+    "id": "mac-and-cheese",
+    "nazwa": "Mac and cheese",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "makaron",
+      "zapiekanka"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "makaron łokcie",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "ser cheddar",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 40,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "mąka pszenna",
+        "ilosc": 40,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "mleko",
+        "ilosc": 600,
+        "jednostka": "ml",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "musztarda",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka słodka mielona",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "bułka tarta",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "pieczywo"
+      }
+    ],
+    "kroki": [
+      "Makaron ugotuj al dente.",
+      "Na maśle podsmaż mąkę, stopniowo wlewaj mleko i gotuj, aż sos zgęstnieje.",
+      "Zdejmij z ognia, wmieszaj większość startego sera, musztardę, paprykę i sól.",
+      "Połącz z makaronem, przełóż do naczynia, posyp resztą sera i bułką tartą.",
+      "Zapiekaj 15 minut w 200°C."
+    ]
+  },
+  {
+    "id": "owsianka-nocna",
+    "nazwa": "Owsianka nocna z masłem orzechowym",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "śniadanie",
+      "przekąska"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 10,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "słodkie",
+      "bez gotowania"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "płatki owsiane",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      },
+      {
+        "nazwa": "napój owsiany",
+        "ilosc": 250,
+        "jednostka": "ml",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "nasiona chia",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "masło orzechowe",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "banany",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "syrop klonowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "inne"
+      },
+      {
+        "nazwa": "cynamon",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Wymieszaj płatki, chia, napój owsiany, syrop i cynamon w dwóch słoikach.",
+      "Odstaw do lodówki na noc (min. 4 godziny).",
+      "Rano dodaj plasterki banana i masło orzechowe."
+    ]
+  },
+  {
+    "id": "kurczak-bbq-z-batatami",
+    "nazwa": "Kurczak BBQ z batatami i coleslawem",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 50,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "z piekarnika"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "udka z kurczaka",
+        "ilosc": 1000,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "sos barbecue",
+        "ilosc": 6,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "batat",
+        "ilosc": 3,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka wędzona",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "czosnek",
+        "ilosc": 2,
+        "jednostka": "ząbek",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "kapusta biała",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "marchew",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "majonez",
+        "ilosc": 3,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "ocet winny",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "oleje-i-ocet"
+      }
+    ],
+    "kroki": [
+      "Udka natrzyj czosnkiem, papryką, solą i połową sosu BBQ.",
+      "Bataty pokrój w łódeczki i wymieszaj z olejem i solą.",
+      "Piecz kurczaka i bataty w 200°C przez 40 minut; w połowie posmaruj mięso resztą sosu.",
+      "Kapustę poszatkuj, marchew zetrzyj i wymieszaj z majonezem, octem i solą."
+    ]
+  },
+  {
+    "id": "salatka-cobb",
+    "nazwa": "Sałatka Cobb",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "obiad",
+      "kolacja"
+    ],
+    "porcjeBazowe": 4,
+    "czasMin": 30,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "sałatka"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": true,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "sałata rzymska",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pierś z kurczaka",
+        "ilosc": 400,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "boczek wędzony",
+        "ilosc": 150,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "awokado",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidorki koktajlowe",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "ser cheddar",
+        "ilosc": 80,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "oliwa z oliwek",
+        "ilosc": 4,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "ocet winny",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "musztarda dijon",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Kurczaka dopraw i usmaż lub upiecz, a potem pokrój w kostkę.",
+      "Boczek usmaż na chrupko, jajka ugotuj na twardo.",
+      "Wymieszaj oliwę, ocet, musztardę, sól i pieprz na sos.",
+      "Na sałacie ułóż rzędami kurczaka, boczek, jajka, awokado, pomidorki i ser.",
+      "Polej sosem przed podaniem."
+    ]
+  },
+  {
+    "id": "kanapka-klubowa",
+    "nazwa": "Kanapka klubowa",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "kolacja"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 20,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "kanapki"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "chleb tostowy",
+        "ilosc": 6,
+        "jednostka": "kromka",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "pierś z kurczaka",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "boczek wędzony",
+        "ilosc": 80,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "sałata",
+        "ilosc": 0.25,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "majonez",
+        "ilosc": 2,
+        "jednostka": "łyżka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżeczka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Kurczaka posól, usmaż na oleju i pokrój w plastry; boczek usmaż na chrupko.",
+      "Kromki opiecz w tosterze i posmaruj majonezem.",
+      "Składaj trzy kromki: kurczak i sałata, potem boczek i pomidor.",
+      "Przekrój po przekątnej i zepnij wykałaczkami."
+    ]
+  },
+  {
+    "id": "jajka-z-boczkiem",
+    "nazwa": "Jajka sadzone z boczkiem i tostami",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "śniadanie"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 15,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "mięsne",
+      "jajka",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": false,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "jajka",
+        "ilosc": 4,
+        "jednostka": "szt.",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "boczek wędzony",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "mieso"
+      },
+      {
+        "nazwa": "chleb tostowy",
+        "ilosc": 4,
+        "jednostka": "kromka",
+        "dzial": "pieczywo"
+      },
+      {
+        "nazwa": "masło",
+        "ilosc": 15,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "pomidory",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      }
+    ],
+    "kroki": [
+      "Boczek usmaż na suchej patelni na chrupko i odłóż.",
+      "Na wytopionym tłuszczu usmaż jajka sadzone, dopraw solą i pieprzem.",
+      "Kromki opiecz i posmaruj masłem.",
+      "Podawaj z boczkiem i plastrami pomidora."
+    ]
+  },
+  {
+    "id": "tofu-scramble",
+    "nazwa": "Tofu scramble z warzywami",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "śniadanie"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 15,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wegańskie",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": true,
+      "bezglutenowe": false,
+      "bezlaktozy": true
+    },
+    "skladniki": [
+      {
+        "nazwa": "tofu",
+        "ilosc": 300,
+        "jednostka": "g",
+        "dzial": "miedzynarodowe"
+      },
+      {
+        "nazwa": "cebula",
+        "ilosc": 0.5,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "papryka czerwona",
+        "ilosc": 1,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "szpinak świeży",
+        "ilosc": 100,
+        "jednostka": "g",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "kurkuma",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "papryka wędzona",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "olej rzepakowy",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "oleje-i-ocet"
+      },
+      {
+        "nazwa": "sól",
+        "ilosc": 0.5,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "pieprz czarny",
+        "ilosc": 0.25,
+        "jednostka": "łyżeczka",
+        "dzial": "przyprawy-i-sosy"
+      },
+      {
+        "nazwa": "chleb żytni",
+        "ilosc": 4,
+        "jednostka": "kromka",
+        "dzial": "pieczywo"
+      }
+    ],
+    "kroki": [
+      "Na oleju podsmaż cebulę i paprykę pokrojone w kostkę.",
+      "Dodaj tofu rozkruszone palcami, kurkumę i paprykę wędzoną, smaż 5 minut.",
+      "Wmieszaj szpinak, aż zwiędnie, dopraw solą i pieprzem.",
+      "Podawaj z chlebem."
+    ]
+  },
+  {
+    "id": "koktajl-bananowy",
+    "nazwa": "Koktajl bananowo-jagodowy",
+    "kuchnia": "amerykańska",
+    "posilek": [
+      "śniadanie",
+      "przekąska"
+    ],
+    "porcjeBazowe": 2,
+    "czasMin": 5,
+    "trudnosc": "łatwe",
+    "tagi": [
+      "wege",
+      "słodkie",
+      "szybkie"
+    ],
+    "dieta": {
+      "wege": true,
+      "weganskie": false,
+      "bezglutenowe": false,
+      "bezlaktozy": false
+    },
+    "skladniki": [
+      {
+        "nazwa": "banany",
+        "ilosc": 2,
+        "jednostka": "szt.",
+        "dzial": "warzywa-i-owoce"
+      },
+      {
+        "nazwa": "owoce leśne mrożone",
+        "ilosc": 200,
+        "jednostka": "g",
+        "dzial": "mrozonki"
+      },
+      {
+        "nazwa": "jogurt naturalny",
+        "ilosc": 250,
+        "jednostka": "g",
+        "dzial": "nabial-i-jajka"
+      },
+      {
+        "nazwa": "miód",
+        "ilosc": 1,
+        "jednostka": "łyżka",
+        "dzial": "konserwy-i-sloiki"
+      },
+      {
+        "nazwa": "płatki owsiane",
+        "ilosc": 30,
+        "jednostka": "g",
+        "dzial": "makarony-i-kasze"
+      }
+    ],
+    "kroki": [
+      "Wszystkie składniki włóż do blendera.",
+      "Miksuj do uzyskania gładkiej konsystencji, w razie potrzeby dolej trochę wody.",
+      "Przelej do szklanek i od razu podawaj."
+    ]
+  }
+]
